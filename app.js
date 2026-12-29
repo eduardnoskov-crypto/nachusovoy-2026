@@ -115,6 +115,8 @@
 
   /* ---------------- countdown ---------------- */
   const countdown = $('#countdown');
+  const cdLabel = $('#cdLabel');
+  const cdNote = $('.hero-countdown .cd-note');
   const cd = {
     days: $('[data-cd="days"]'),
     hours: $('[data-cd="hours"]'),
@@ -125,7 +127,9 @@
   function tickCountdown() {
     const diff = EVENT_START - Date.now();
     if (diff <= 0) {
-      if (countdown) countdown.innerHTML = '<span class="cd-finished">Фестиваль уже идёт. Добро пожаловать на Чусовую.</span>';
+      if (cdLabel) cdLabel.textContent = 'Восьмой фестиваль завершён';
+      if (cdNote) cdNote.hidden = true;
+      if (countdown) countdown.innerHTML = '<span class="cd-finished">Фестиваль прошёл 27—29 ноября 2026 года. <a href="itogi.html">Смотреть итоги →</a></span>';
       clearInterval(tickCountdown._timer);
       return;
     }
