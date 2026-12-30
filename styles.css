@@ -185,12 +185,12 @@ input,select,textarea{font:inherit;color:inherit}
 .header-inner{display:flex;align-items:center;gap:32px}
 .brand{display:flex;align-items:center;gap:11px;flex:none}
 .brand-mark{
-  display:grid;place-items:center;flex:none;
-  width:38px;height:38px;border-radius:50%;
-  overflow:hidden;background:#06121a;
-  box-shadow:0 4px 14px rgba(0,0,0,.28);
+  display:block;flex:none;
+  height:54px;width:auto;aspect-ratio:512 / 858;
+  border-radius:9px;overflow:hidden;background:#06121a;
+  box-shadow:0 0 0 1px rgba(159,214,255,.38),0 6px 16px rgba(0,0,0,.32);
 }
-.brand-mark img{display:block;width:100%;height:100%}
+.brand-mark img{display:block;width:100%;height:100%;object-fit:contain}
 .brand-text{display:flex;flex-direction:column;line-height:1.1}
 .brand-text b{font-size:13.5px;font-weight:600;letter-spacing:.04em}
 .brand-text small{font-size:8.5px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:rgba(220,231,234,.48);margin-top:3px}
@@ -1196,7 +1196,7 @@ input,select,textarea{font:inherit;color:inherit}
   display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:clamp(24px,4vw,50px);
   padding-bottom:clamp(40px,6vw,64px);
 }
-.brand--footer .brand-mark{width:44px;height:44px}
+.brand--footer .brand-mark{height:64px;width:auto}
 .brand--footer .brand-text b{font-size:15px}
 .footer-brand p{margin:18px 0 0;font-size:11.5px;line-height:1.7;color:rgba(220,231,234,.5)}
 .footer-mail{display:inline-block;margin-top:14px;font-size:11.5px;color:rgba(220,231,234,.7);border-bottom:1px solid rgba(220,231,234,.2);padding-bottom:2px}
@@ -1493,7 +1493,7 @@ input,select,textarea{font:inherit;color:inherit}
 }
 @media (max-width:480px){
   .brand-text small{display:none}
-  .brand-mark{width:34px;height:34px}
+  .brand-mark{height:48px;width:auto}
   .header-actions .btn{display:none}
   .cd-cell{padding:0 14px}
   .pullquote{font-size:18px}
